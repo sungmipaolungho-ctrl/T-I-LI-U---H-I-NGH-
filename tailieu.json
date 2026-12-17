@@ -1,5 +1,17 @@
 [
     {
+        "type":  "hdnd",
+        "title":  "Kỳ họp HĐND xã",
+        "date":  "2026-12-17",
+        "description":  "",
+        "documents":  [
+                          {
+                              "name":  "HỢP ĐỒNG XE NGỌC CƯỜNG ĐOÀN BQL ĐI PHÚ YÊN.doc",
+                              "url":  "https://github.com/sungmipaolungho-ctrl/T-I-LI-U---H-I-NGH-/raw/refs/heads/main/tai-lieu/a352dc69ef-H_P___NG_XE_NG_C_C__NG__O_N_BQL__I_PH__Y_N.doc"
+                          }
+                      ]
+    },
+    {
         "type":  "ubnd",
         "title":  "Thường vụ",
         "date":  "2026-12-17",

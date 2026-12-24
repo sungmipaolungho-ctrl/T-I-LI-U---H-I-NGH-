@@ -1,6 +1,18 @@
 [
     {
         "type":  "hdnd",
+        "title":  "KỲ HỌP THỨ 7 VĂN BẢN CỦA UBND",
+        "date":  "2026-12-24",
+        "description":  "",
+        "documents":  [
+                          {
+                              "name":  "13. NQ Du toan 2027.pdf",
+                              "url":  "https://github.com/sungmipaolungho-ctrl/T-I-LI-U---H-I-NGH-/raw/refs/heads/main/tai-lieu/63b13aec82-13._NQ_Du_toan_2027.pdf"
+                          }
+                      ]
+    },
+    {
+        "type":  "hdnd",
         "title":  "VĂN BẢN CỦA HĐND",
         "date":  "2026-12-24",
         "description":  "",

@@ -1,3 +1,14 @@
 [
-
+    {
+        "type":  "hdnd",
+        "title":  "VĂN BẢN CỦA HĐND",
+        "date":  "2026-12-24",
+        "description":  "",
+        "documents":  [
+                          {
+                              "name":  "13-BC tổng kết hoạt động ban VHXH 2026.pdf",
+                              "url":  "https://github.com/sungmipaolungho-ctrl/T-I-LI-U---H-I-NGH-/raw/refs/heads/main/tai-lieu/d9791f0625-13-BC_t_ng_k_t_ho_t___ng_ban_VHXH_2026.pdf"
+                          }
+                      ]
+    }
 ]
